@@ -103,4 +103,4 @@ Yes. It runs 12 read-only HTTP GET checks with zero exploitation payloads.
 
 Distributed under the MIT Licence. See [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. All rights reserved.
